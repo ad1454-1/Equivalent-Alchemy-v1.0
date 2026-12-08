@@ -1,0 +1,19 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "misc",
+	"ingredients": [
+		"minecraft:charcoal",
+		"minecraft:cobblestone",
+		"minecraft:cobblestone",
+		"minecraft:cobblestone",
+		"minecraft:cobblestone",
+		"minecraft:cobblestone",
+		"minecraft:cobblestone",
+		"minecraft:cobblestone",
+		"minecraft:cobblestone"
+	],
+	"result": {
+		"count": 40,
+		"id": "projecte:low_covalence_dust"
+	}
+}

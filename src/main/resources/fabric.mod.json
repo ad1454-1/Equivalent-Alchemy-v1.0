@@ -1,0 +1,44 @@
+{
+	"schemaVersion": 1,
+	"id": "projecte",
+	"version": "1.1.0-fabric-1.21.11",
+	"name": "Equivalent Alchemy",
+	"description": "A Fabric 1.21.11 alchemy mod inspired by ProjectE.",
+	"icon": "assets/projecte/logo.png",
+	"authors": [
+		"SinKillerJ",
+		"MaPePeR",
+		"williewillus",
+		"Lilylicious",
+		"pupnewfster"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"mixins": [
+		"projecte.mixins.json"
+	],
+	"entrypoints": {
+		"main": [
+			"moze_intel.projecte.PE211"
+		],
+		"client": [
+			"moze_intel.projecte.client.PE211Client"
+		],
+		"jade": [
+			"moze_intel.projecte.integration.jade.PEJadePlugin"
+		],
+		"jei_mod_plugin": [
+			"moze_intel.projecte.integration.jei.PEJeiPlugin"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": "1.21.11",
+		"fabric-api": "*",
+		"java": ">=21"
+	},
+	"recommends": {
+		"jade": "*",
+		"jei": "*"
+	}
+}

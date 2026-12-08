@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "equipment",
+	"key": {
+		"I": "minecraft:iron_ingot",
+		"L": "minecraft:lava_bucket"
+	},
+	"pattern": [
+		"III",
+		"ILI",
+		"III"
+	],
+	"result": {
+		"count": 1,
+		"id": "projecte:iron_band"
+	}
+}

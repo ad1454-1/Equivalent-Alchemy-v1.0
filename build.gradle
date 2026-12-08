@@ -1,0 +1,61 @@
+plugins {
+	id 'fabric-loom' version '1.17.20'
+	id 'maven-publish'
+}
+
+version = project.mod_version
+group = 'moze_intel.projecte'
+
+base {
+	archivesName = 'equivalent-alchemy'
+}
+
+repositories {
+	maven {
+		name = 'AliyunPublic'
+		url = 'https://maven.aliyun.com/repository/public'
+	}
+	maven {
+		name = 'Fabric'
+		url = 'https://maven.fabricmc.net/'
+	}
+	mavenCentral()
+	maven {
+		name = 'Modrinth'
+		url = 'https://api.modrinth.com/maven'
+	}
+}
+
+loom {
+	enableModProvidedJavadoc = false
+	interfaceInjection {
+		enableDependencyInterfaceInjection = false
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// Optional integrations: present at compile time, runtime is optional.
+
+	compileOnly 'com.google.code.findbugs:jsr305:3.0.2'
+	modCompileOnly "maven.modrinth:jade:21.1.6+fabric"
+	modCompileOnly "maven.modrinth:jei:27.55.0.122"
+}
+
+processResources {
+	inputs.property 'version', project.version
+	filesMatching('fabric.mod.json') {
+		expand 'version': project.version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	options.release = 21
+	options.encoding = 'UTF-8'
+	options.compilerArgs += ['-Xmaxerrs', '10000']
+}

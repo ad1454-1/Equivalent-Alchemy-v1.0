@@ -1,0 +1,12 @@
+{
+	"minecraft:dirt": "minecraft:grass_block",
+	"minecraft:grass_block": "minecraft:dirt",
+	"minecraft:sand": "minecraft:glass",
+	"minecraft:glass": "minecraft:sand",
+	"minecraft:cobblestone": "minecraft:stone",
+	"minecraft:stone": "minecraft:cobblestone",
+	"minecraft:gravel": "minecraft:sand",
+	"minecraft:oak_log": "minecraft:oak_planks",
+	"minecraft:oak_planks": "minecraft:oak_log",
+	"minecraft:clay": "minecraft:terracotta"
+}

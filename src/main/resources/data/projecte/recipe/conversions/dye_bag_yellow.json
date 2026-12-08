@@ -1,0 +1,12 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"category": "equipment",
+	"ingredients": [
+		"#projecte:alchemical_bags",
+		"minecraft:yellow_dye"
+	],
+	"result": {
+		"count": 1,
+		"id": "projecte:yellow_alchemical_bag"
+	}
+}

@@ -1,0 +1,21 @@
+# Gradle / build output
+.gradle/
+build/
+run/
+out/
+logs/
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep release artifacts in dist/
+!dist/
+!dist/*.jar
+!dist/SHA256SUMS.txt

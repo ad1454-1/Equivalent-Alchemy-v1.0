@@ -1,0 +1,111 @@
+{
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:component",
+		"component": "projecte:mode",
+		"cases": [
+			{
+				"when": 0,
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:component",
+					"component": "projecte:active",
+					"cases": [
+						{
+							"when": true,
+							"model": {
+								"type": "minecraft:model",
+								"model": "projecte:item/arcana_zero_on"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "projecte:item/arcana_zero_off"
+					}
+				}
+			},
+			{
+				"when": 1,
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:component",
+					"component": "projecte:active",
+					"cases": [
+						{
+							"when": true,
+							"model": {
+								"type": "minecraft:model",
+								"model": "projecte:item/arcana_ignition_on"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "projecte:item/arcana_ignition_off"
+					}
+				}
+			},
+			{
+				"when": 2,
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:component",
+					"component": "projecte:active",
+					"cases": [
+						{
+							"when": true,
+							"model": {
+								"type": "minecraft:model",
+								"model": "projecte:item/arcana_harv_on"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "projecte:item/arcana_harv_off"
+					}
+				}
+			},
+			{
+				"when": 3,
+				"model": {
+					"type": "minecraft:select",
+					"property": "minecraft:component",
+					"component": "projecte:active",
+					"cases": [
+						{
+							"when": true,
+							"model": {
+								"type": "minecraft:model",
+								"model": "projecte:item/arcana_swrg_on"
+							}
+						}
+					],
+					"fallback": {
+						"type": "minecraft:model",
+						"model": "projecte:item/arcana_swrg_off"
+					}
+				}
+			}
+		],
+		"fallback": {
+			"type": "minecraft:select",
+			"property": "minecraft:component",
+			"component": "projecte:active",
+			"cases": [
+				{
+					"when": true,
+					"model": {
+						"type": "minecraft:model",
+						"model": "projecte:item/arcana_zero_on"
+					}
+				}
+			],
+			"fallback": {
+				"type": "minecraft:model",
+				"model": "projecte:item/arcana_zero_off"
+			}
+		}
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"key": {
+		"A": "projecte:aeternalis_fuel",
+		"D": "minecraft:diamond_block"
+	},
+	"pattern": [
+		"AAA",
+		"ADA",
+		"AAA"
+	],
+	"result": {
+		"count": 1,
+		"id": "projecte:dark_matter"
+	}
+}

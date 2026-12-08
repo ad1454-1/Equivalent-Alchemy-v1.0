@@ -1,0 +1,22 @@
+{
+	"required": true,
+	"package": "moze_intel.projecte.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"ItemMixin",
+		"ItemBarMixin",
+		"ItemEntityAccessor",
+		"LivingEntityDamageMixin",
+		"LivingEntityMagicAccessor",
+		"PrimedTntMixin",
+		"PlayerSweepMixin",
+		"FireBlockMixin",
+		"ResultSlotMixin"
+	],
+	"client": [
+		"HandRenderMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

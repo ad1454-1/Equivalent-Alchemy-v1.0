@@ -1,0 +1,6 @@
+{
+  "layers": {
+    "humanoid": [ { "texture": "projecte:dm_armor" } ],
+    "humanoid_leggings": [ { "texture": "projecte:dm_armor" } ]
+  }
+}

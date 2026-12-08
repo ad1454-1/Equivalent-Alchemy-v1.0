@@ -1,0 +1,1 @@
+b9663be4b13814daac30f3b1ca1401d53c3b7ee653deb4b224ba172f3f3cae45  equivalent-alchemy-1.1.0-fabric-1.21.11.jar
